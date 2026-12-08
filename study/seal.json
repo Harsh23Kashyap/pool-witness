@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-08T01:49:00.393683+00:00",
+  "stage": "before any evaluation outcomes",
+  "sha256": {
+    "study/PROTOCOL.md": "ca1342316297eea8ad9007ed7e0b9e8a420e448419c1efff754a3781871dbb75",
+    "study/inputs.json": "0bb3835b08c870955911217b26e755fe519f9e7bad2f80e70967e56d111a783d",
+    "code/prepare_inputs.py": "9b2cc89b2d531b020f35cdb7adbabdd010c1437941cd95e529119e3f9b0ca529"
+  }
+}
