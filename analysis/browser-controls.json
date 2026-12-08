@@ -1,0 +1,25 @@
+{
+  "pool_case_budget_checks": 24,
+  "cases": [
+    1,
+    17,
+    38,
+    41
+  ],
+  "methods": [
+    "similarity",
+    "sentinel",
+    "full"
+  ],
+  "budgets": [
+    20,
+    24
+  ],
+  "manual_grid_Enter_selector_and_duplicate_checked": true,
+  "axes_recipe_pair_opener_cohort_opener_paging_checked": true,
+  "empty_pair_and_cohort_filter_recovery": true,
+  "quality_regression_filter_cells": 13,
+  "rescue_filter_cells": 3,
+  "case_to_budget_Tab_visible_outline": true,
+  "scope": "Actual local CUA interactions, scoped checks; full keyboard journey and manual accessibility gaps remain"
+}

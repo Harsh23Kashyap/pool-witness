@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/kuangfei-long/ex2bundle",
+  "commit": "588358a04e602409c725607ba9d780475b38985b",
+  "source_file": "utils/fast_prefilter.py",
+  "source_sha256": "dd1b9bb52679f7cbe1527f2524f6d504c52df014978776d12c91b5fc45aa7533",
+  "numpy": "2.4.4",
+  "case_budget_probes": 96,
+  "ranking_functions_checked": [
+    "fast_topk_distinct",
+    "fast_topk"
+  ],
+  "functions_compiled": [
+    "normalize_rows_inplace",
+    "first_rows_per_sid",
+    "fast_topk_distinct",
+    "fast_topk"
+  ],
+  "result": "all exact selected IDs and ordering agree",
+  "scope": "Reviewed AST-isolated pure numeric ranking functions on authored vectors; no upstream model, CPLEX, corpus, topic model, or full pipeline execution"
+}

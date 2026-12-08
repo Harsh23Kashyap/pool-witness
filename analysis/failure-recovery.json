@@ -1,0 +1,17 @@
+[
+  {
+    "route": "recover",
+    "error": "Evidence request failed (503). Saved results are unavailable.",
+    "recovered": "Saved cell 1 of 96 · independent ranking · original bounds unchanged"
+  },
+  {
+    "route": "badchecksum",
+    "error": "Evidence checksum mismatch. Saved results are unavailable.",
+    "recovered": "Saved cell 1 of 96 · independent ranking · original bounds unchanged"
+  },
+  {
+    "route": "invalid",
+    "error": "Invalid saved case or selection.",
+    "exportCount": 0
+  }
+]

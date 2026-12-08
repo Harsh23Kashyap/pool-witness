@@ -1,0 +1,170 @@
+[
+  {
+    "case": "1",
+    "budget": "20",
+    "method": "similarity",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "1",
+    "budget": "20",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "1",
+    "budget": "20",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "1",
+    "budget": "24",
+    "method": "similarity",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "1",
+    "budget": "24",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "1",
+    "budget": "24",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 10 + 30, quality 193.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "20",
+    "method": "similarity",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "20",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "20",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "24",
+    "method": "similarity",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "24",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "17",
+    "budget": "24",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 6 + 10, quality 187.",
+    "loadEnabled": true
+  },
+  {
+    "case": "38",
+    "budget": "20",
+    "method": "similarity",
+    "banner": "No original-bound-feasible pair survives this pool. The full target still has a feasible pair. This is candidate-pool loss, not proof that the original constraints are impossible.",
+    "loadEnabled": false
+  },
+  {
+    "case": "38",
+    "budget": "20",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 8 + 11, quality 63.",
+    "loadEnabled": true
+  },
+  {
+    "case": "38",
+    "budget": "20",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 12 + 17, quality 170.",
+    "loadEnabled": true
+  },
+  {
+    "case": "38",
+    "budget": "24",
+    "method": "similarity",
+    "banner": "A feasible pair survives. Saved optimum: tuples 16 + 21, quality 103.",
+    "loadEnabled": true
+  },
+  {
+    "case": "38",
+    "budget": "24",
+    "method": "sentinel",
+    "banner": "A feasible pair survives. Saved optimum: tuples 8 + 21, quality 78.",
+    "loadEnabled": true
+  },
+  {
+    "case": "38",
+    "budget": "24",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 12 + 17, quality 170.",
+    "loadEnabled": true
+  },
+  {
+    "case": "41",
+    "budget": "20",
+    "method": "similarity",
+    "banner": "No original-bound-feasible pair survives this pool. The full target still has a feasible pair. This is candidate-pool loss, not proof that the original constraints are impossible.",
+    "loadEnabled": false
+  },
+  {
+    "case": "41",
+    "budget": "20",
+    "method": "sentinel",
+    "banner": "No original-bound-feasible pair survives this pool. The full target still has a feasible pair. This is candidate-pool loss, not proof that the original constraints are impossible.",
+    "loadEnabled": false
+  },
+  {
+    "case": "41",
+    "budget": "20",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 17 + 45, quality 197.",
+    "loadEnabled": true
+  },
+  {
+    "case": "41",
+    "budget": "24",
+    "method": "similarity",
+    "banner": "No original-bound-feasible pair survives this pool. The full target still has a feasible pair. This is candidate-pool loss, not proof that the original constraints are impossible.",
+    "loadEnabled": false
+  },
+  {
+    "case": "41",
+    "budget": "24",
+    "method": "sentinel",
+    "banner": "No original-bound-feasible pair survives this pool. The full target still has a feasible pair. This is candidate-pool loss, not proof that the original constraints are impossible.",
+    "loadEnabled": false
+  },
+  {
+    "case": "41",
+    "budget": "24",
+    "method": "full",
+    "banner": "A feasible pair survives. Saved optimum: tuples 17 + 45, quality 197.",
+    "loadEnabled": true
+  }
+]

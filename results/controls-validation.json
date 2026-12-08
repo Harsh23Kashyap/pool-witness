@@ -1,0 +1,8 @@
+{
+  "known_answers": 6,
+  "row_order_case_budget_invariances": 96,
+  "feature_unit_case_budget_axis_invariances": 288,
+  "feature_rescaling_scope": "Feature values and original bounds scaled together, embeddings fixed; no re-learning bounds after changing units",
+  "byte_identical_replay": true,
+  "raw_sha256": "8c98df82e144473916800edac4d93dd86620dde35f5af6dcecaf17a8bca23870"
+}

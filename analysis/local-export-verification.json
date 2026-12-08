@@ -1,0 +1,11 @@
+{
+  "actual_download": "pool-witness-cell-75.json",
+  "full_case_and_all_methods_exact": true,
+  "manual_pair": [
+    12,
+    17
+  ],
+  "manual_browser_arithmetic_exact": true,
+  "export_sha256": "74ada8cf6babc655a69f1eb69e5f0e82599632d6393b6cfe46a4dc504f13534e",
+  "scope": "Local actual browser download, not hosted proof"
+}

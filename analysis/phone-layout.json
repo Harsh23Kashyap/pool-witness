@@ -1,0 +1,22 @@
+[
+  {
+    "view": "Workbench",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Pair ledger",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Cohort",
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Methods",
+    "scroll": 390,
+    "width": 390
+  }
+]

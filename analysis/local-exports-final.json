@@ -1,0 +1,15 @@
+{
+  "actual_json": "pool-witness-cell-75 (1).json",
+  "full_case_all_methods_and_manual_pair_exact": true,
+  "method": "sentinel",
+  "selected_pair": [
+    8,
+    11
+  ],
+  "json_sha256": "2e6c9455fda4d550cd1096b46eed9156cda527192cf164395dc293082bad1072",
+  "actual_csv": "pool-witness-cell-75-pairs.csv",
+  "csv_rows": 496,
+  "all_csv_fields_and_order_exact": true,
+  "csv_sha256": "379d1d40eacb1cae5c5b86681811d6324682f5d4bb36149ed24c77fe5f2eb12d",
+  "scope": "Actual local browser downloads, not hosted proof"
+}

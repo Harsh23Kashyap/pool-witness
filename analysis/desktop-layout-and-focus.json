@@ -1,0 +1,29 @@
+{
+  "layout": [
+    {
+      "view": "Workbench",
+      "scroll": 1200,
+      "width": 1200
+    },
+    {
+      "view": "Pair ledger",
+      "scroll": 1200,
+      "width": 1200
+    },
+    {
+      "view": "Cohort",
+      "scroll": 1200,
+      "width": 1200
+    },
+    {
+      "view": "Methods",
+      "scroll": 1200,
+      "width": 1200
+    }
+  ],
+  "caseTabFocus": {
+    "action": "budget",
+    "outline": "solid",
+    "role": "SELECT"
+  }
+}

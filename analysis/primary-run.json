@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-08T01:49:48.057886+00:00",
+  "python": "3.14.7",
+  "elapsed_seconds": 0.11937595900235465,
+  "output_sha256": "8c98df82e144473916800edac4d93dd86620dde35f5af6dcecaf17a8bca23870",
+  "inputs_sha256": "0bb3835b08c870955911217b26e755fe519f9e7bad2f80e70967e56d111a783d",
+  "primary_code_sha256": "deedc35d9b8dcb3a8d0c5bd2b80c48dce55d57d8b596ee5e74e7fcb04f92d325",
+  "output": "results/study.json"
+}

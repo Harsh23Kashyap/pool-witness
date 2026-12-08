@@ -1,0 +1,85 @@
+{
+  "pin": "588358a04e602409c725607ba9d780475b38985b",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 2100,
+      "sha256": "b2aae2be0690755cb941face4b40032c5c9085949973fee6adb5747104156cfe"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1078,
+      "sha256": "4f06744c49d6f84a4ddbda3384ce2522033eab0ac0ae2d136ccc80bce76dd48b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10937,
+      "sha256": "3a6deb42ed7c4a86457de7a8926f1025b364adff972d7328f8b0fb041f52f7fb"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 2667,
+      "sha256": "9feda5bc5f3c85eed54c7ec736dbb5b2246fa3e74674eaae72035050e4c5660b"
+    },
+    {
+      "path": "data/tpch_schema.sql",
+      "bytes": 3099,
+      "sha256": "a5df21ba78edb09cd78131409bc3bd2ac62d23b5452d9b74f1d57e4e55de5133"
+    },
+    {
+      "path": "experiments/relaxation_methods/README.md",
+      "bytes": 1397,
+      "sha256": "478c7c872854edd8a20f93b844b1bd9aacdae0eebfe740be31cf770f15b05ef6"
+    },
+    {
+      "path": "experiments/run_tpch.py",
+      "bytes": 8125,
+      "sha256": "09ba20daebc751e17989ddab376f9112102bf18fe9091b8fe4c55302282bd8ad"
+    },
+    {
+      "path": "models/base.py",
+      "bytes": 4071,
+      "sha256": "748f638e0f3727f624d27f4be379288d2c132470cfea111b91033d41f1e5b67a"
+    },
+    {
+      "path": "models/ex2bundle.py",
+      "bytes": 14780,
+      "sha256": "666817d846e30fee5889c9ad32f15aebbcf3ee30b7b15b78c2244cc5bc8e453a"
+    },
+    {
+      "path": "models/ex2bundle_fullscan.py",
+      "bytes": 5148,
+      "sha256": "a7ca31175dbc6aa34ebca7ae74404ed68f049e59915347aa184611e278579324"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 370,
+      "sha256": "d89853e2f52c2e0662b46a97e1fcca19902ec547274f21a9ab434e8d17765178"
+    },
+    {
+      "path": "utils/fast_prefilter.py",
+      "bytes": 2103,
+      "sha256": "dd1b9bb52679f7cbe1527f2524f6d504c52df014978776d12c91b5fc45aa7533"
+    },
+    {
+      "path": "utils/filtering.py",
+      "bytes": 2021,
+      "sha256": "f591a776fdb8fc61cb023081f0889e7d935f83271110f4c1ba43f744466ec8ed"
+    },
+    {
+      "path": "utils/filtering_sids.py",
+      "bytes": 4598,
+      "sha256": "1a2e1c0881baa12433ef6517b7950d21e9f4b03a8a0c03a7650645cfd0cdd670"
+    },
+    {
+      "path": "utils/hausdorff_distance.py",
+      "bytes": 4521,
+      "sha256": "e705921d6b6158eba659b715f1cee1551ec14b0415888fb2c2366a45f3236ef9"
+    },
+    {
+      "path": "utils/slider.py",
+      "bytes": 3687,
+      "sha256": "0d2aca3d18c908039b7eb6f14c4c6c3c8455fdcacdb0561903e12e12a1818a26"
+    }
+  ]
+}

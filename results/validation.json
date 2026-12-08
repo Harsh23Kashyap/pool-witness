@@ -1,0 +1,14 @@
+{
+  "cases": 48,
+  "cells": 96,
+  "independent_sql_pair_checks": 122688,
+  "all_pool_memberships_bounds_ties_margins_quality_and_summaries_verified": true,
+  "corruptions_caught": [
+    "selectedID",
+    "feature_sum",
+    "pool_membership",
+    "bound",
+    "quality",
+    "denominator"
+  ]
+}
